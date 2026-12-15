@@ -59,30 +59,31 @@ type CreateInvoiceResponse struct {
 }
 
 type CallbackRequest struct {
-	MerchantCode         string `form:"merchantCode"`
-	Amount               int64  `form:"amount"`
-	MerchantOrderID      string `form:"merchantOrderId"`
-	ProductDetail        string `form:"productDetail"`
-	AdditionalParam      string `form:"additionalParam"`
-	PaymentCode          string `form:"paymentCode"`
-	ResultCode           string `form:"resultCode"`
-	MerchantUserID       string `form:"merchantUserId"`
-	Reference            string `form:"reference"`
-	Signature            string `form:"signature"`
-	PublisherOrderID     string `form:"publisherOrderId"`
-	SpUserHash           string `form:"spUserHash"`
-	SettlementDate       string `form:"settlementDate"`
-	IssuerCode           string `form:"issuerCode"`
-	BankAppCode          string `form:"bankAppCode"`
-	BankOrderID          string `form:"bankOrderId"`
-	BankRespCode         string `form:"bankRespCode"`
-	BankRespMsg          string `form:"bankRespMsg"`
-	CardName             string `form:"cardName"`
-	CardType             string `form:"cardType"`
-	MaskedNumber         string `form:"maskedNumber"`
-	TokenID              string `form:"tokenId"`
-	TransactionState     string `form:"transactionState"`
+	MerchantCode           string `form:"merchantCode"`
+	Amount                 int64  `form:"amount"`
+	MerchantOrderID        string `form:"merchantOrderId"`
+	ProductDetail          string `form:"productDetail"`
+	AdditionalParam        string `form:"additionalParam"`
+	PaymentCode            string `form:"paymentCode"`
+	ResultCode             string `form:"resultCode"`
+	MerchantUserID         string `form:"merchantUserId"`
+	Reference              string `form:"reference"`
+	Signature              string `form:"signature"`
+	PublisherOrderID       string `form:"publisherOrderId"`
+	SpUserHash             string `form:"spUserHash"`
+	SettlementDate         string `form:"settlementDate"`
+	IssuerCode             string `form:"issuerCode"`
+	BankAppCode            string `form:"bankAppCode"`
+	BankOrderID            string `form:"bankOrderId"`
+	BankRespCode           string `form:"bankRespCode"`
+	BankRespMsg            string `form:"bankRespMsg"`
+	CardName               string `form:"cardName"`
+	CardType               string `form:"cardType"`
+	MaskedNumber           string `form:"maskedNumber"`
+	TokenID                string `form:"tokenId"`
+	TransactionState       string `form:"transactionState"`
 	TransactionStateStatus string `form:"transactionStateStatus"`
-	MerchantCustomerID   string `form:"merchantCustomerId"`
-	ExpiryDate           string `form:"expiryDate"`
+	MerchantCustomerID     string `form:"merchantCustomerId"`
+	ExpiryDate             string `form:"expiryDate"`
+	CustomerName           string `form:"customerName"`
 }
